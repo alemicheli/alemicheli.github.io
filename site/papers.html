@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Papers — Alessandro Micheli</title>
+  <meta name="description" content="Selected publications by Alessandro Micheli.">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%23f9f8f4'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='monospace' font-size='18' fill='%231b1a17'%3Ea%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --paper: #f9f8f4;
+      --ink: #1b1a17;
+      --muted: #6e6b63;
+      --rule: #e4e1d8;
+      --link-line: #c7c2b4;
+      --select: #eae5d5;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      background: var(--paper);
+      color: var(--ink);
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+      margin: 0;
+      font-family: "IBM Plex Mono", ui-monospace, monospace;
+      font-size: 14.5px;
+      line-height: 1.78;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    ::selection {
+      background: var(--select);
+      color: var(--ink);
+    }
+
+    main {
+      max-width: 64ch;
+      margin: 0 auto;
+      padding: clamp(3.5rem, 11vh, 7.5rem) 1.5rem 6rem;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: underline;
+      text-decoration-thickness: 1px;
+      text-decoration-color: var(--link-line);
+      text-underline-offset: 3px;
+      transition: text-decoration-color 150ms ease;
+    }
+
+    a:hover,
+    a:focus-visible {
+      text-decoration-color: var(--ink);
+    }
+
+    a:focus-visible {
+      outline: 1px solid var(--ink);
+      outline-offset: 2px;
+    }
+
+    .back {
+      display: inline-block;
+      margin-bottom: 2.5rem;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    h1 {
+      margin: 0 0 1.6rem;
+      padding-bottom: 0.45rem;
+      border-bottom: 1px solid var(--rule);
+      font-size: 0.78rem;
+      font-weight: 400;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+
+    .entries {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .entry {
+      display: grid;
+      grid-template-columns: 3.5rem 1fr;
+      column-gap: 1.5rem;
+      margin-bottom: 1.65rem;
+    }
+
+    .entry:last-child {
+      margin-bottom: 0;
+    }
+
+    .year {
+      color: var(--muted);
+      font-size: 0.88rem;
+      padding-top: 0.08rem;
+      user-select: none;
+    }
+
+    .title {
+      margin: 0;
+    }
+
+    .authors {
+      margin: 0.2rem 0 0;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    .meta {
+      margin: 0.25rem 0 0;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      gap: 0.1rem 0.65rem;
+      color: var(--muted);
+      font-size: 0.88rem;
+    }
+
+    .meta .venue {
+      font-style: italic;
+    }
+
+    .meta .ext {
+      color: var(--ink);
+      white-space: nowrap;
+    }
+
+    @media (max-width: 560px) {
+      body {
+        font-size: 14px;
+      }
+
+      .entry {
+        grid-template-columns: 1fr;
+        row-gap: 0.1rem;
+      }
+
+      .year:empty {
+        display: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <a class="back" href="/">← Alessandro Micheli</a>
+
+    <h1>Selected Papers</h1>
+    <ol class="entries">
+      <li class="entry">
+        <span class="year">2026</span>
+        <div>
+          <p class="title">Discrete Wasserstein Flows for One-Step Generative Modeling</p>
+          <p class="authors">A. Micheli, A. Zerio, S. Bhatt</p>
+          <p class="meta">
+            <span class="venue">NeurIPS 2026 Workshop (GDDL)</span>
+            <a class="ext" href="https://gddl-neurips-2026.github.io/" target="_blank" rel="noreferrer">[workshop]</a>
+          </p>
+        </div>
+      </li>
+
+      <li class="entry">
+        <span class="year" aria-hidden="true"></span>
+        <div>
+          <p class="title">Generative Modeling on Metric Graphs via Neural Optimal Transport</p>
+          <p class="authors">A. Micheli, Y. Cao, A. Monod, S. Bhatt</p>
+          <p class="meta">
+            <span class="venue">NeurIPS 2026 Workshop (GDDL)</span>
+            <a class="ext" href="https://arxiv.org/abs/2606.16273" target="_blank" rel="noreferrer">[arXiv]</a>
+            <a class="ext" href="https://gddl-neurips-2026.github.io/" target="_blank" rel="noreferrer">[workshop]</a>
+          </p>
+        </div>
+      </li>
+
+      <li class="entry">
+        <span class="year" aria-hidden="true"></span>
+        <div>
+          <p class="title">Sequence-Informed Geometric Evaluation of RNA 3D Structures</p>
+          <p class="authors">A. Zerio, Y. Yao, A. Micheli, R. G. Huber, M. Sikic, S. Bhatt, A. R. Masegosa, Y. Pan</p>
+          <p class="meta">
+            <span class="venue">NeurIPS 2026 Workshop (GEM)</span>
+            <a class="ext" href="https://arxiv.org/abs/2609.10644" target="_blank" rel="noreferrer">[arXiv]</a>
+            <a class="ext" href="https://www.gembio.ai/" target="_blank" rel="noreferrer">[workshop]</a>
+          </p>
+        </div>
+      </li>
+
+      <li class="entry">
+        <span class="year" aria-hidden="true"></span>
+        <div>
+          <p class="title">Riemannian Neural Optimal Transport</p>
+          <p class="authors">A. Micheli, Y. Cao, A. Monod, S. Bhatt</p>
+          <p class="meta">
+            <span class="venue">ICML 2026</span>
+            <a class="ext" href="https://icml.cc/virtual/2026/poster/62618" target="_blank" rel="noreferrer">[poster]</a>
+            <a class="ext" href="https://www.youtube.com/watch?v=MF86GdCWRAc" target="_blank" rel="noreferrer">[talk]</a>
+          </p>
+        </div>
+      </li>
+
+      <li class="entry">
+        <span class="year" aria-hidden="true"></span>
+        <div>
+          <p class="title">Entropic Riemannian Neural Optimal Transport</p>
+          <p class="authors">A. Micheli, S. Sapora, A. Monod, S. Bhatt</p>
+          <p class="meta">
+            <span class="venue">Preprint, May 2026</span>
+            <a class="ext" href="https://arxiv.org/abs/2605.04255" target="_blank" rel="noreferrer">[arXiv]</a>
+          </p>
+        </div>
+      </li>
+
+      <li class="entry">
+        <span class="year">2025</span>
+        <div>
+          <p class="title">NeuralSurv: Deep Survival Analysis with Bayesian Uncertainty Quantification</p>
+          <p class="authors">A. Micheli et al.</p>
+          <p class="meta">
+            <span class="venue">NeurIPS 2025</span>
+            <a class="ext" href="https://openreview.net/pdf?id=c768Z1FwDL" target="_blank" rel="noreferrer">[openreview]</a>
+          </p>
+        </div>
+      </li>
+    </ol>
+  </main>
+</body>
+</html>
